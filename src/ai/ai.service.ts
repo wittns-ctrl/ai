@@ -4,7 +4,7 @@ import { ConfigService } from '@nestjs/config';
 
 @Injectable()
 export class Ai {
-  private  ai: GoogleGenAI;
+  private ai: GoogleGenAI;
   private readonly model: string;
 
   constructor(private readonly config: ConfigService) {

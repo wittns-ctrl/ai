@@ -11,7 +11,7 @@ import { Ai } from './ai/ai.service';
       isGlobal: true,
     }),
   ],
-  controllers: [AppController,AiController],
-  providers: [AppService,Ai],
+  controllers: [AppController, AiController],
+  providers: [AppService, Ai],
 })
 export class AppModule {}
