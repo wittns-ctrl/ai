@@ -3,8 +3,8 @@ import { GoogleGenAI } from '@google/genai';
 import { ConfigService } from '@nestjs/config';
 
 @Injectable()
-export class GeminiService {
-  private readonly ai: GoogleGenAI;
+export class Ai {
+  private  ai: GoogleGenAI;
   private readonly model: string;
 
   constructor(private readonly config: ConfigService) {
@@ -25,7 +25,6 @@ export class GeminiService {
       model: this.model,
       contents: prompt,
     });
-
-    return response.text;
+    return response.text ?? '';
   }
 }
